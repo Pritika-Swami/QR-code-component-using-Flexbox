@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.attribution { 
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+        background-color: hsl(212, 45%, 89%);
+        text-align: center;
+
+}
+
+.main{
+    height: 32rem;
+    width: 20rem;
+    background-color: white;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    margin-top: 10rem;
+    margin-bottom: 5rem;
+    font-family: "Outfit",sans-serif;
+}
+
+.qr-code{
+    height: 20rem;
+    width: 20rem;
+    margin-bottom: 1rem;
+}
+
+img{
+    height: 20rem;
+    width: 20rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+h2{
+    color: hsl(218, 44%, 22%);
+    text-align: center;
+    font-weight: 2000;
+    margin-bottom: 1rem;
+}
+
+p{
+    color: hsl(216, 15%, 48%);
+    text-align: center;
+    font-weight: 400;
+    font-size: 1.05rem;
+    margin: 0rem 1rem 1.5rem 1rem;
+}
